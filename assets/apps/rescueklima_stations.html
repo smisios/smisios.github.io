@@ -733,7 +733,9 @@
     <div class="detail-cell"><div class="dc-label">Period</div><div class="dc-value">${period}</div></div>
     <div class="detail-cell"><div class="dc-label">Years</div><div class="dc-value">${years.length}</div></div>
     <div class="detail-cell"><div class="dc-label">WMO ID</div><div class="dc-value">${st.WMO_id ?? "—"}</div></div>
-    <div class="detail-cell" style="grid-column:1/-1"><div class="dc-label">Owner</div><div class="dc-value" style="font-family:var(--font);font-size:12px">${st.owner || "—"}</div></div>
+    <div class="detail-cell" style="grid-column:1/-1"><div class="dc-label">Owner</div><div class="dc-value" style="font-family:var(--font);font-size:12px">${
+      st.owner || "—"
+    }</div></div>
   `;
 
         const vars = variablesAsList(st.variables);

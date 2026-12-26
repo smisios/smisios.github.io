@@ -1,4 +1,4 @@
-***
+---
 
 ## Solar cycle and climate
 
