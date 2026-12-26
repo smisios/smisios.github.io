@@ -1,0 +1,6 @@
+# Sites that block automated link checkers (work fine in a browser)
+https?://(www\.)?ecmwf\.int/.*
+https?://.*onlinelibrary\.wiley\.com/.*
+https?://link\.springer\.com/.*
+# Template documentation (CUSTOMIZE.md) refers to an optional file not used here
+.*assets/json/resume\.json
