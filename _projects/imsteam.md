@@ -7,6 +7,7 @@ importance: 1
 category: ongoing
 giscus_comments: false
 ---
+
 The goals of ImSTEAM are to:
 G1: Improve European secondary education systems by integrating immersive technologies (VR/AR/MR) into STEAM education,
 significantly enhancing student competencies in alignment with PISA 2025 standards.

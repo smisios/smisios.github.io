@@ -1,5 +1,4 @@
 ---
-
 layout: page
 
 title: gallery
@@ -11,16 +10,15 @@ permalink: /gallery/
 nav: true
 
 nav_order: 5
-
 ---
 
 <div class="gallery">
 
-  {% for image in site.data.gallery %}
+{% for image in site.data.gallery %}
 
     <figure class="gallery-item">
 
-      <a 
+      <a
 
         href="{{ '/assets/img/gallery/' | append: image.url | relative_url }}"
 
@@ -32,7 +30,7 @@ nav_order: 5
 
       >
 
-        <img 
+        <img
 
           src="{{ '/assets/img/gallery/' | append: image.url | relative_url }}"
 
@@ -46,7 +44,7 @@ nav_order: 5
 
     </figure>
 
-  {% endfor %}
+{% endfor %}
 
 </div>
 

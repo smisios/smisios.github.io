@@ -2,7 +2,7 @@
 layout: about
 title: about me
 permalink: /
-subtitle: <a href='https://kefak.academyofathens.gr/en/individuals/staff'>Assistant Researcher in Planetary and Climate Variability</a> 
+subtitle: <a href='https://kefak.academyofathens.gr/en/individuals/staff'>Assistant Researcher in Planetary and Climate Variability</a>
 
 profile:
   align: right
@@ -35,10 +35,9 @@ social: true # includes social icons at the bottom of the page
 > <i class="fas fa-quote-right"></i><br />
 > —&nbsp;The Killers
 
-
 I am an atmospheric physicist and climate modeler. I am Assistant Researcher in the [Research Centre for Atmospheric Physics and Climatology](https://kefak.academyofathens.gr/en) at the [Academy of Athens](https://www.academyofathens.gr).
 
-My research blends modelling and observations to help articulate the role of external forcings in the climate system. 
+My research blends modelling and observations to help articulate the role of external forcings in the climate system.
 
 I have been involved in the development and evaluation of the MPI-ESM, EMAC/MESSy and HadGEM3-GC3.1 global climate models. I have co-led the SPARC SolarMIP (Solar Model Intercomparison Project) an international programme for the first ever intercomparison of the CMIP5 climate model simulations in regards to the solar cycle availability and effects in the atmosphere and surface.
 

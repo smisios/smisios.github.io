@@ -31,8 +31,6 @@
       year: 2016 - 2019
       description: Decadal influence of Solar Cycle
 
-
-
 - title: Education
   type: time_table
   contents:
@@ -40,18 +38,14 @@
       institution: Max Planck Institute for Meteorology
       year: 2012
       description:
-      - Influences of the 11-yr solar cycle on the tropical atmosphere and oceans
+        - Influences of the 11-yr solar cycle on the tropical atmosphere and oceans
 
     - title: Master of Science
       institution: Aristotle University of Thessaloniki
       year: 2007
       description: Influence of the solar activity on the stratospheric climate and circulation.
-        
-        
+
     - title: Diploma in Physics
       institution: Aristotle University of Thessaloniki
       year: 2004
       description: Error estimation of narrow-band UV instruments for monochromatic radiation measurements.
-
-
-

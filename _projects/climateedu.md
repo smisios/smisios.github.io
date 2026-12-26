@@ -7,6 +7,7 @@ importance: 1
 category: ongoing
 giscus_comments: false
 ---
+
 The Climate-Edu project aims to advance Climate Change Education
 (CCE) in Greece by leveraging the Copernicus Climate Change
 Service (C3S) data into national educational and professional
@@ -21,4 +22,3 @@ combines BSc and MSc courses, interactive Massive Open Online
 Courses (MOOCs), summer schools, workshops, public engagement
 events, and innovative Meteorological Walking Tours, integrating Greece’s historical meteorological
 knowledge with modern C3S datasets.
-
